@@ -1,85 +1,170 @@
 {
  "temporada": 2026,
- "semana": 12,
- "actualizado": "2026-11-24",
+ "semana": 15,
+ "actualizado": "2026-12-15",
  "descansan": [],
- "records": {},
- "ultimo_partido": {},
+ "records": {
+  "ARI": "4-9",
+  "ATL": "3-10",
+  "BAL": "4-9",
+  "BUF": "11-2",
+  "CAR": "7-6",
+  "CHI": "11-2",
+  "CIN": "9-4",
+  "CLE": "8-5",
+  "DAL": "5-8",
+  "DEN": "10-3",
+  "DET": "10-3",
+  "GB": "7-6",
+  "HOU": "5-8",
+  "IND": "4-9",
+  "JAX": "9-4",
+  "KC": "9-4",
+  "LAC": "2-11",
+  "LAR": "7-6",
+  "LV": "5-8",
+  "MIA": "1-12",
+  "MIN": "10-3",
+  "NE": "7-6",
+  "NO": "3-10",
+  "NYG": "7-5-1",
+  "NYJ": "4-9",
+  "PHI": "4-9",
+  "PIT": "8-5",
+  "SEA": "8-5",
+  "SF": "12-1",
+  "TB": "5-8",
+  "TEN": "2-11",
+  "WSH": "6-6-1"
+ },
+ "ultimo_partido": {
+  "MIN": "2026-12-11T01:15Z",
+  "NE": "2026-12-11T01:15Z",
+  "LAC": "2026-12-13T21:05Z",
+  "LV": "2026-12-13T21:05Z",
+  "NYG": "2026-12-13T21:25Z",
+  "SEA": "2026-12-13T21:25Z",
+  "LAR": "2026-12-13T21:25Z",
+  "SF": "2026-12-13T21:25Z",
+  "BUF": "2026-12-14T01:20Z",
+  "GB": "2026-12-14T01:20Z",
+  "PIT": "2026-12-15T01:15Z",
+  "JAX": "2026-12-15T01:15Z",
+  "ARI": "2026-12-06T21:05Z",
+  "DAL": "2026-12-08T01:15Z",
+  "TB": "2026-12-13T18:00Z",
+  "BAL": "2026-12-13T18:00Z",
+  "NO": "2026-12-13T18:00Z",
+  "CAR": "2026-12-13T18:00Z",
+  "KC": "2026-12-13T18:00Z",
+  "CIN": "2026-12-13T18:00Z",
+  "ATL": "2026-12-13T18:00Z",
+  "CLE": "2026-12-13T18:00Z",
+  "TEN": "2026-12-13T18:00Z",
+  "DET": "2026-12-13T18:00Z",
+  "CHI": "2026-12-13T18:00Z",
+  "MIA": "2026-12-13T18:00Z",
+  "DEN": "2026-12-13T18:00Z",
+  "NYJ": "2026-12-13T18:00Z",
+  "IND": "2026-12-13T18:00Z",
+  "PHI": "2026-12-13T18:00Z",
+  "HOU": "2026-12-13T18:00Z",
+  "WSH": "2026-12-13T18:00Z"
+ },
  "partidos": [
   {
-   "id": "2026-S12-GB-LAR",
-   "fecha_utc": "2026-11-26T01:00Z",
-   "visitante": "GB",
-   "local": "LAR",
+   "id": "2026-S15-SF-LAC",
+   "fecha_utc": "2026-12-18T01:15Z",
+   "visitante": "SF",
+   "local": "LAC",
    "estadio": "SoFi Stadium",
    "ciudad": "Inglewood, CA",
    "neutral": false,
-   "spread_local": -2.5,
-   "spread_local_apertura": -3.5,
-   "over_under": 44.5,
-   "ml_local": -153,
-   "ml_visitante": 128,
-   "ml_local_apertura": -200,
-   "ml_visitante_apertura": 165,
+   "spread_local": 11,
+   "spread_local_apertura": 12.5,
+   "over_under": 49.5,
+   "ml_local": 515,
+   "ml_visitante": -725,
+   "ml_local_apertura": null,
+   "ml_visitante_apertura": null,
    "lesiones": {
-    "LAR": [
+    "LAC": [
      {
-      "jugador": "Coleman Shelton",
-      "pos": "OL",
-      "estatus": "Out",
+      "jugador": "Daiyan Henley",
+      "pos": "LB",
+      "estatus": "Questionable",
       "titular": true
      },
      {
-      "jugador": "Steve Avila",
+      "jugador": "Derwin James",
+      "pos": "S",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Rashawn Slater",
       "pos": "OL",
-      "estatus": "Out",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Tyler Biadasz",
+      "pos": "OL",
+      "estatus": "Injured Reserve",
+      "titular": true
+     }
+    ],
+    "SF": [
+     {
+      "jugador": "Deommodore Lenoir",
+      "pos": "CB",
+      "estatus": "Questionable",
+      "titular": true
+     },
+     {
+      "jugador": "Colton McKivitz",
+      "pos": "OL",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Ricky Pearsall",
+      "pos": "WR",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Malik Mustapha",
+      "pos": "S",
+      "estatus": "Injured Reserve",
       "titular": true
      }
     ]
    }
   },
   {
-   "id": "2026-S12-CHI-DET",
-   "fecha_utc": "2026-11-26T18:00Z",
-   "visitante": "CHI",
-   "local": "DET",
-   "estadio": "Ford Field",
-   "ciudad": "Detroit, MI",
+   "id": "2026-S15-SEA-PHI",
+   "fecha_utc": "2026-12-19T22:00Z",
+   "visitante": "SEA",
+   "local": "PHI",
+   "estadio": "Lincoln Financial Field",
+   "ciudad": "Philadelphia, PA",
    "neutral": false,
-   "spread_local": 2.5,
-   "spread_local_apertura": 2.5,
-   "over_under": 55.5,
-   "ml_local": 115,
-   "ml_visitante": -135,
-   "ml_local_apertura": 115,
-   "ml_visitante_apertura": -135,
-   "lesiones": {}
-  },
-  {
-   "id": "2026-S12-PHI-DAL",
-   "fecha_utc": "2026-11-26T21:30Z",
-   "visitante": "PHI",
-   "local": "DAL",
-   "estadio": "AT&T Stadium",
-   "ciudad": "Arlington, TX",
-   "neutral": false,
-   "spread_local": -8.5,
-   "spread_local_apertura": -8.5,
-   "over_under": 47.5,
-   "ml_local": -450,
-   "ml_visitante": 350,
-   "ml_local_apertura": -475,
-   "ml_visitante_apertura": 375,
+   "spread_local": 11.5,
+   "spread_local_apertura": 8.5,
+   "over_under": 39.5,
+   "ml_local": 475,
+   "ml_visitante": -650,
+   "ml_local_apertura": null,
+   "ml_visitante_apertura": null,
    "lesiones": {
-    "DAL": [
-     {
-      "jugador": "Tyler Booker",
-      "pos": "OL",
-      "estatus": "Out",
-      "titular": true
-     }
-    ],
     "PHI": [
+     {
+      "jugador": "Jalen Hurts",
+      "pos": "QB",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
      {
       "jugador": "Lane Johnson",
       "pos": "OL",
@@ -87,109 +172,212 @@
       "titular": true
      },
      {
-      "jugador": "Tanner McKee",
-      "pos": "QB",
-      "estatus": "Questionable",
-      "titular": true
-     }
-    ]
-   }
-  },
-  {
-   "id": "2026-S12-KC-BUF",
-   "fecha_utc": "2026-11-27T01:20Z",
-   "visitante": "KC",
-   "local": "BUF",
-   "estadio": "Highmark Stadium",
-   "ciudad": "Orchard Park, NY",
-   "neutral": false,
-   "spread_local": -2.5,
-   "spread_local_apertura": -2.5,
-   "over_under": 47.5,
-   "ml_local": -154,
-   "ml_visitante": 129,
-   "ml_local_apertura": -145,
-   "ml_visitante_apertura": 125,
-   "lesiones": {}
-  },
-  {
-   "id": "2026-S12-DEN-PIT",
-   "fecha_utc": "2026-11-27T20:00Z",
-   "visitante": "DEN",
-   "local": "PIT",
-   "estadio": "Acrisure Stadium",
-   "ciudad": "Pittsburgh, PA",
-   "neutral": false,
-   "spread_local": 2.5,
-   "spread_local_apertura": 2.5,
-   "over_under": 37.5,
-   "ml_local": 128,
-   "ml_visitante": -153,
-   "ml_local_apertura": 120,
-   "ml_visitante_apertura": -140,
-   "lesiones": {
-    "PIT": [
-     {
-      "jugador": "Alex Highsmith",
-      "pos": "LB",
-      "estatus": "Doubtful",
-      "titular": true
-     }
-    ]
-   }
-  },
-  {
-   "id": "2026-S12-NYG-IND",
-   "fecha_utc": "2026-11-29T18:00Z",
-   "visitante": "NYG",
-   "local": "IND",
-   "estadio": "Lucas Oil Stadium",
-   "ciudad": "Indianapolis, IN",
-   "neutral": false,
-   "spread_local": 6.5,
-   "spread_local_apertura": 7,
-   "over_under": 42.5,
-   "ml_local": 260,
-   "ml_visitante": -320,
-   "ml_local_apertura": 280,
-   "ml_visitante_apertura": -350,
-   "lesiones": {
-    "NYG": [
-     {
-      "jugador": "Greg Newsome II",
-      "pos": "CB",
-      "estatus": "Out",
-      "titular": true
-     }
-    ]
-   }
-  },
-  {
-   "id": "2026-S12-ATL-MIN",
-   "fecha_utc": "2026-11-29T18:00Z",
-   "visitante": "ATL",
-   "local": "MIN",
-   "estadio": "U.S. Bank Stadium",
-   "ciudad": "Minneapolis, MN",
-   "neutral": false,
-   "spread_local": -7.5,
-   "spread_local_apertura": -7,
-   "over_under": 42.5,
-   "ml_local": -340,
-   "ml_visitante": 270,
-   "ml_local_apertura": -300,
-   "ml_visitante_apertura": 250,
-   "lesiones": {
-    "MIN": [
-     {
-      "jugador": "Jordan Addison",
-      "pos": "WR",
+      "jugador": "Dallas Goedert",
+      "pos": "TE",
       "estatus": "Doubtful",
       "titular": true
      },
      {
-      "jugador": "Kyler Murray",
+      "jugador": "Zack Baun",
+      "pos": "LB",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Jalyx Hunt",
+      "pos": "EDGE",
+      "estatus": "Questionable",
+      "titular": true
+     }
+    ],
+    "SEA": [
+     {
+      "jugador": "Abraham Lucas",
+      "pos": "OL",
+      "estatus": "Questionable",
+      "titular": true
+     },
+     {
+      "jugador": "Jarran Reed",
+      "pos": "DL",
+      "estatus": "Questionable",
+      "titular": true
+     },
+     {
+      "jugador": "Nehemiah Pritchett",
+      "pos": "CB",
+      "estatus": "Questionable",
+      "titular": true
+     },
+     {
+      "jugador": "Anthony Bradford",
+      "pos": "OL",
+      "estatus": "Injured Reserve",
+      "titular": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-S15-CHI-BUF",
+   "fecha_utc": "2026-12-20T01:20Z",
+   "visitante": "CHI",
+   "local": "BUF",
+   "estadio": "Highmark Stadium",
+   "ciudad": "Orchard Park, NY",
+   "neutral": false,
+   "spread_local": -2,
+   "spread_local_apertura": -2.5,
+   "over_under": 56.5,
+   "ml_local": -145,
+   "ml_visitante": 125,
+   "ml_local_apertura": null,
+   "ml_visitante_apertura": null,
+   "lesiones": {
+    "BUF": [
+     {
+      "jugador": "Greg Rousseau",
+      "pos": "EDGE",
+      "estatus": "Questionable",
+      "titular": true
+     },
+     {
+      "jugador": "Josh Palmer",
+      "pos": "WR",
+      "estatus": "Injured Reserve",
+      "titular": true
+     }
+    ],
+    "CHI": [
+     {
+      "jugador": "Colston Loveland",
+      "pos": "TE",
+      "estatus": "Out",
+      "titular": true
+     },
+     {
+      "jugador": "D'Andre Swift",
+      "pos": "RB",
+      "estatus": "Questionable",
+      "titular": true
+     },
+     {
+      "jugador": "Dayo Odeyingbo",
+      "pos": "EDGE",
+      "estatus": "Injured Reserve",
+      "titular": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-S15-CIN-CAR",
+   "fecha_utc": "2026-12-20T18:00Z",
+   "visitante": "CIN",
+   "local": "CAR",
+   "estadio": "Bank of America Stadium",
+   "ciudad": "Charlotte, NC",
+   "neutral": false,
+   "spread_local": 3.5,
+   "spread_local_apertura": null,
+   "over_under": 55.5,
+   "ml_local": 167,
+   "ml_visitante": -195,
+   "ml_local_apertura": null,
+   "ml_visitante_apertura": null,
+   "lesiones": {
+    "CAR": [
+     {
+      "jugador": "Patrick Jones II",
+      "pos": "EDGE",
+      "estatus": "Questionable",
+      "titular": true
+     },
+     {
+      "jugador": "Jaycee Horn",
+      "pos": "CB",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Taylor Moton",
+      "pos": "OL",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Xavier Legette",
+      "pos": "WR",
+      "estatus": "Injured Reserve",
+      "titular": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-S15-MIA-GB",
+   "fecha_utc": "2026-12-20T18:00Z",
+   "visitante": "MIA",
+   "local": "GB",
+   "estadio": "Lambeau Field",
+   "ciudad": "Green Bay, WI",
+   "neutral": false,
+   "spread_local": -13.5,
+   "spread_local_apertura": null,
+   "over_under": 42.5,
+   "ml_local": -950,
+   "ml_visitante": 630,
+   "ml_local_apertura": null,
+   "ml_visitante_apertura": null,
+   "lesiones": {
+    "GB": [
+     {
+      "jugador": "Tucker Kraft",
+      "pos": "TE",
+      "estatus": "Doubtful",
+      "titular": true
+     },
+     {
+      "jugador": "Aaron Banks",
+      "pos": "OL",
+      "estatus": "Questionable",
+      "titular": true
+     },
+     {
+      "jugador": "Edgerrin Cooper",
+      "pos": "LB",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Jayden Reed",
+      "pos": "WR",
+      "estatus": "Injured Reserve",
+      "titular": true
+     }
+    ],
+    "MIA": [
+     {
+      "jugador": "Malik Willis",
       "pos": "QB",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "De'Von Achane",
+      "pos": "RB",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Zach Sieler",
+      "pos": "DL",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Austin Jackson",
+      "pos": "OL",
       "estatus": "Questionable",
       "titular": true
      }
@@ -197,97 +385,553 @@
    }
   },
   {
-   "id": "2026-S12-TEN-JAX",
-   "fecha_utc": "2026-11-29T18:00Z",
-   "visitante": "TEN",
-   "local": "JAX",
-   "estadio": "EverBank Stadium",
-   "ciudad": "Jacksonville, FL",
-   "neutral": false,
-   "spread_local": -14.5,
-   "spread_local_apertura": -14,
-   "over_under": 47.5,
-   "ml_local": -1100,
-   "ml_visitante": 700,
-   "ml_local_apertura": -1100,
-   "ml_visitante_apertura": 750,
-   "lesiones": {}
-  },
-  {
-   "id": "2026-S12-BAL-HOU",
-   "fecha_utc": "2026-11-29T18:00Z",
-   "visitante": "BAL",
+   "id": "2026-S15-JAX-HOU",
+   "fecha_utc": "2026-12-20T18:00Z",
+   "visitante": "JAX",
    "local": "HOU",
    "estadio": "NRG Stadium",
    "ciudad": "Houston, TX",
    "neutral": false,
-   "spread_local": -6.5,
-   "spread_local_apertura": -6.5,
-   "over_under": 46.5,
-   "ml_local": -310,
-   "ml_visitante": 250,
-   "ml_local_apertura": -300,
-   "ml_visitante_apertura": 250,
-   "lesiones": {}
+   "spread_local": 3,
+   "spread_local_apertura": 1.5,
+   "over_under": 47.5,
+   "ml_local": 128,
+   "ml_visitante": -152,
+   "ml_local_apertura": 104,
+   "ml_visitante_apertura": -123,
+   "lesiones": {
+    "HOU": [
+     {
+      "jugador": "Aireontae Ersery",
+      "pos": "OL",
+      "estatus": "Doubtful",
+      "titular": true
+     },
+     {
+      "jugador": "Trent Brown",
+      "pos": "OL",
+      "estatus": "Doubtful",
+      "titular": true
+     },
+     {
+      "jugador": "Ed Ingram",
+      "pos": "OL",
+      "estatus": "Questionable",
+      "titular": true
+     },
+     {
+      "jugador": "David Montgomery",
+      "pos": "RB",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Azeez Al-Shaair",
+      "pos": "LB",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Jayden Higgins",
+      "pos": "WR",
+      "estatus": "Injured Reserve",
+      "titular": true
+     }
+    ],
+    "JAX": [
+     {
+      "jugador": "Walker Little",
+      "pos": "OL",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Anton Harrison",
+      "pos": "OL",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Jarrian Jones",
+      "pos": "CB",
+      "estatus": "Injured Reserve",
+      "titular": true
+     }
+    ]
+   }
   },
   {
-   "id": "2026-S12-NO-CIN",
-   "fecha_utc": "2026-11-29T18:00Z",
-   "visitante": "NO",
-   "local": "CIN",
-   "estadio": "Paycor Stadium",
-   "ciudad": "Cincinnati, OH",
+   "id": "2026-S15-CLE-NYG",
+   "fecha_utc": "2026-12-20T18:00Z",
+   "visitante": "CLE",
+   "local": "NYG",
+   "estadio": "MetLife Stadium",
+   "ciudad": "East Rutherford, NJ",
    "neutral": false,
-   "spread_local": -10.5,
-   "spread_local_apertura": -10,
-   "over_under": 51.5,
-   "ml_local": -650,
-   "ml_visitante": 475,
-   "ml_local_apertura": -600,
-   "ml_visitante_apertura": 450,
-   "lesiones": {}
+   "spread_local": -2.5,
+   "spread_local_apertura": -3,
+   "over_under": 39.5,
+   "ml_local": -148,
+   "ml_visitante": 125,
+   "ml_local_apertura": -145,
+   "ml_visitante_apertura": 123,
+   "lesiones": {
+    "NYG": [
+     {
+      "jugador": "Jevon Holland",
+      "pos": "S",
+      "estatus": "Questionable",
+      "titular": true
+     },
+     {
+      "jugador": "Jaxson Dart",
+      "pos": "QB",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Brian Burns",
+      "pos": "EDGE",
+      "estatus": "Injured Reserve",
+      "titular": true
+     }
+    ],
+    "CLE": [
+     {
+      "jugador": "Quinshon Judkins",
+      "pos": "RB",
+      "estatus": "Questionable",
+      "titular": true
+     },
+     {
+      "jugador": "Carson Schwesinger",
+      "pos": "LB",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Deshaun Watson",
+      "pos": "QB",
+      "estatus": "Injured Reserve",
+      "titular": true
+     }
+    ]
+   }
   },
   {
-   "id": "2026-S12-NYJ-MIA",
-   "fecha_utc": "2026-11-29T18:00Z",
-   "visitante": "NYJ",
-   "local": "MIA",
-   "estadio": "Hard Rock Stadium",
-   "ciudad": "Miami Gardens, FL",
-   "neutral": false,
-   "spread_local": 3.5,
-   "spread_local_apertura": 4,
-   "over_under": 41.5,
-   "ml_local": 175,
-   "ml_visitante": -210,
-   "ml_local_apertura": 175,
-   "ml_visitante_apertura": -210,
-   "lesiones": {}
-  },
-  {
-   "id": "2026-S12-NE-LAC",
-   "fecha_utc": "2026-11-29T21:05Z",
-   "visitante": "NE",
-   "local": "LAC",
-   "estadio": "SoFi Stadium",
-   "ciudad": "Inglewood, CA",
+   "id": "2026-S15-IND-TEN",
+   "fecha_utc": "2026-12-20T18:00Z",
+   "visitante": "IND",
+   "local": "TEN",
+   "estadio": "Nissan Stadium",
+   "ciudad": "Nashville, TN",
    "neutral": false,
    "spread_local": -1.5,
-   "spread_local_apertura": -3.5,
-   "over_under": 35.5,
-   "ml_local": -118,
-   "ml_visitante": -102,
-   "ml_local_apertura": -200,
-   "ml_visitante_apertura": 165,
+   "spread_local_apertura": -1.5,
+   "over_under": 47.5,
+   "ml_local": -111,
+   "ml_visitante": -107,
+   "ml_local_apertura": -125,
+   "ml_visitante_apertura": 106,
    "lesiones": {
-    "LAC": [
+    "TEN": [
      {
-      "jugador": "Justin Herbert",
+      "jugador": "JC Latham",
+      "pos": "OL",
+      "estatus": "Questionable",
+      "titular": true
+     },
+     {
+      "jugador": "Dan Moore Jr.",
+      "pos": "OL",
+      "estatus": "Questionable",
+      "titular": true
+     },
+     {
+      "jugador": "Peter Skoronski",
+      "pos": "OL",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Wan'Dale Robinson",
+      "pos": "WR",
+      "estatus": "Injured Reserve",
+      "titular": true
+     }
+    ],
+    "IND": [
+     {
+      "jugador": "Sauce Gardner",
+      "pos": "CB",
+      "estatus": "Questionable",
+      "titular": true
+     },
+     {
+      "jugador": "Alec Pierce",
+      "pos": "WR",
+      "estatus": "Injured Reserve",
+      "titular": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-S15-BAL-PIT",
+   "fecha_utc": "2026-12-20T18:00Z",
+   "visitante": "BAL",
+   "local": "PIT",
+   "estadio": "Acrisure Stadium",
+   "ciudad": "Pittsburgh, PA",
+   "neutral": false,
+   "spread_local": -3,
+   "spread_local_apertura": -3,
+   "over_under": 39.5,
+   "ml_local": -156,
+   "ml_visitante": 132,
+   "ml_local_apertura": -152,
+   "ml_visitante_apertura": 128,
+   "lesiones": {
+    "PIT": [
+     {
+      "jugador": "DeShon Elliott",
+      "pos": "S",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Mason McCormick",
+      "pos": "OL",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Derrick Harmon",
+      "pos": "DL",
+      "estatus": "Injured Reserve",
+      "titular": true
+     }
+    ],
+    "BAL": [
+     {
+      "jugador": "Lamar Jackson",
       "pos": "QB",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Trey Hendrickson",
+      "pos": "EDGE",
+      "estatus": "Questionable",
+      "titular": true
+     },
+     {
+      "jugador": "Nate Wiggins",
+      "pos": "CB",
+      "estatus": "Questionable",
+      "titular": true
+     },
+     {
+      "jugador": "Rashod Bateman",
+      "pos": "WR",
+      "estatus": "Questionable",
+      "titular": true
+     },
+     {
+      "jugador": "Tyler Loop",
+      "pos": "K",
+      "estatus": "Injured Reserve",
+      "titular": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-S15-NO-TB",
+   "fecha_utc": "2026-12-20T18:00Z",
+   "visitante": "NO",
+   "local": "TB",
+   "estadio": "Raymond James Stadium",
+   "ciudad": "Tampa, FL",
+   "neutral": false,
+   "spread_local": -6.5,
+   "spread_local_apertura": -6.5,
+   "over_under": 44.5,
+   "ml_local": -307,
+   "ml_visitante": 250,
+   "ml_local_apertura": -314,
+   "ml_visitante_apertura": 255,
+   "lesiones": {
+    "TB": [
+     {
+      "jugador": "Antoine Winfield Jr.",
+      "pos": "S",
+      "estatus": "Questionable",
+      "titular": true
+     },
+     {
+      "jugador": "Chris Godwin Jr.",
+      "pos": "WR",
+      "estatus": "Questionable",
+      "titular": true
+     },
+     {
+      "jugador": "Alex Anzalone",
+      "pos": "LB",
       "estatus": "Questionable",
       "titular": true
      }
     ],
+    "NO": [
+     {
+      "jugador": "Tyler Shough",
+      "pos": "QB",
+      "estatus": "Out",
+      "titular": true
+     },
+     {
+      "jugador": "Pete Werner",
+      "pos": "LB",
+      "estatus": "Questionable",
+      "titular": true
+     },
+     {
+      "jugador": "Bryan Bresee",
+      "pos": "DL",
+      "estatus": "Injured Reserve",
+      "titular": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-S15-ATL-WSH",
+   "fecha_utc": "2026-12-20T18:00Z",
+   "visitante": "ATL",
+   "local": "WSH",
+   "estadio": "Northwest Stadium",
+   "ciudad": "Landover, MD",
+   "neutral": false,
+   "spread_local": -6,
+   "spread_local_apertura": -5.5,
+   "over_under": 40.5,
+   "ml_local": -267,
+   "ml_visitante": 219,
+   "ml_local_apertura": -227,
+   "ml_visitante_apertura": 189,
+   "lesiones": {
+    "WSH": [
+     {
+      "jugador": "Laremy Tunsil",
+      "pos": "OL",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Terry McLaurin",
+      "pos": "WR",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Sam Cosmi",
+      "pos": "OL",
+      "estatus": "Questionable",
+      "titular": true
+     },
+     {
+      "jugador": "Daron Payne",
+      "pos": "DL",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Javon Kinlaw",
+      "pos": "DL",
+      "estatus": "Injured Reserve",
+      "titular": true
+     }
+    ],
+    "ATL": [
+     {
+      "jugador": "Michael Penix Jr.",
+      "pos": "QB",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Jalon Walker",
+      "pos": "EDGE",
+      "estatus": "Injured Reserve",
+      "titular": true
+     },
+     {
+      "jugador": "Divine Deablo",
+      "pos": "LB",
+      "estatus": "Injured Reserve",
+      "titular": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-S15-NYJ-ARI",
+   "fecha_utc": "2026-12-20T21:05Z",
+   "visitante": "NYJ",
+   "local": "ARI",
+   "estadio": "State Farm Stadium",
+   "ciudad": "Glendale, AZ",
+   "neutral": false,
+   "spread_local": 3.5,
+   "spread_local_apertura": null,
+   "over_under": 44.5,
+   "ml_local": 155,
+   "ml_visitante": -180,
+   "ml_local_apertura": null,
+   "ml_visitante_apertura": null,
+   "lesiones": {
+    "NYJ": [
+     {
+      "jugador": "Jamien Sherwood",
+      "pos": "LB",
+      "estatus": "Questionable",
+      "titular": true
+     },
+     {
+      "jugador": "Malachi Moore",
+      "pos": "S",
+      "estatus": "Questionable",
+      "titular": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-S15-DEN-LV",
+   "fecha_utc": "2026-12-20T21:25Z",
+   "visitante": "DEN",
+   "local": "LV",
+   "estadio": "Allegiant Stadium",
+   "ciudad": "Las Vegas, NV",
+   "neutral": false,
+   "spread_local": 6,
+   "spread_local_apertura": null,
+   "over_under": 44.5,
+   "ml_local": 223,
+   "ml_visitante": -265,
+   "ml_local_apertura": null,
+   "ml_visitante_apertura": null,
+   "lesiones": {
+    "LV": [
+     {
+      "jugador": "Brock Bowers",
+      "pos": "TE",
+      "estatus": "Questionable",
+      "titular": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-S15-DAL-LAR",
+   "fecha_utc": "2026-12-20T21:25Z",
+   "visitante": "DAL",
+   "local": "LAR",
+   "estadio": "SoFi Stadium",
+   "ciudad": "Inglewood, CA",
+   "neutral": false,
+   "spread_local": -3.5,
+   "spread_local_apertura": null,
+   "over_under": 51.5,
+   "ml_local": -187,
+   "ml_visitante": 187,
+   "ml_local_apertura": null,
+   "ml_visitante_apertura": null,
+   "lesiones": {
+    "LAR": [
+     {
+      "jugador": "Omar Speights",
+      "pos": "LB",
+      "estatus": "Out",
+      "titular": true
+     },
+     {
+      "jugador": "Josh Wallace",
+      "pos": "CB",
+      "estatus": "Doubtful",
+      "titular": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-S15-DET-MIN",
+   "fecha_utc": "2026-12-21T01:20Z",
+   "visitante": "DET",
+   "local": "MIN",
+   "estadio": "U.S. Bank Stadium",
+   "ciudad": "Minneapolis, MN",
+   "neutral": false,
+   "spread_local": -3.5,
+   "spread_local_apertura": -2.5,
+   "over_under": 46,
+   "ml_local": -195,
+   "ml_visitante": 167,
+   "ml_local_apertura": null,
+   "ml_visitante_apertura": null,
+   "lesiones": {
+    "DET": [
+     {
+      "jugador": "Penei Sewell",
+      "pos": "OL",
+      "estatus": "Out",
+      "titular": true
+     },
+     {
+      "jugador": "Jahmyr Gibbs",
+      "pos": "RB",
+      "estatus": "Questionable",
+      "titular": true
+     }
+    ],
+    "MIN": [
+     {
+      "jugador": "Andrew Van Ginkel",
+      "pos": "EDGE",
+      "estatus": "Out",
+      "titular": true
+     },
+     {
+      "jugador": "Isaiah Rodgers",
+      "pos": "CB",
+      "estatus": "Out",
+      "titular": true
+     },
+     {
+      "jugador": "Blake Cashman",
+      "pos": "LB",
+      "estatus": "Questionable",
+      "titular": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-S15-NE-KC",
+   "fecha_utc": "2026-12-22T01:15Z",
+   "visitante": "NE",
+   "local": "KC",
+   "estadio": "GEHA Field at Arrowhead Stadium",
+   "ciudad": "Kansas City, MO",
+   "neutral": false,
+   "spread_local": -10.5,
+   "spread_local_apertura": null,
+   "over_under": 39,
+   "ml_local": -610,
+   "ml_visitante": 455,
+   "ml_local_apertura": null,
+   "ml_visitante_apertura": null,
+   "lesiones": {
     "NE": [
      {
       "jugador": "Drake Maye",
@@ -298,117 +942,19 @@
      {
       "jugador": "A.J. Brown",
       "pos": "WR",
-      "estatus": "Doubtful",
+      "estatus": "Injured Reserve",
       "titular": true
      }
     ]
    }
-  },
-  {
-   "id": "2026-S12-WSH-ARI",
-   "fecha_utc": "2026-11-29T21:25Z",
-   "visitante": "WSH",
-   "local": "ARI",
-   "estadio": "State Farm Stadium",
-   "ciudad": "Glendale, AZ",
-   "neutral": false,
-   "spread_local": 7.5,
-   "spread_local_apertura": 7,
-   "over_under": 40.5,
-   "ml_local": 275,
-   "ml_visitante": -350,
-   "ml_local_apertura": 275,
-   "ml_visitante_apertura": -350,
-   "lesiones": {
-    "ARI": [
-     {
-      "jugador": "Carson Beck",
-      "pos": "QB",
-      "estatus": "Questionable",
-      "titular": true
-     }
-    ]
-   }
-  },
-  {
-   "id": "2026-S12-SEA-SF",
-   "fecha_utc": "2026-11-29T21:25Z",
-   "visitante": "SEA",
-   "local": "SF",
-   "estadio": "Levi's Stadium",
-   "ciudad": "Santa Clara, CA",
-   "neutral": false,
-   "spread_local": -3.5,
-   "spread_local_apertura": -2,
-   "over_under": 46.5,
-   "ml_local": -176,
-   "ml_visitante": 148,
-   "ml_local_apertura": -130,
-   "ml_visitante_apertura": 110,
-   "lesiones": {
-    "SF": [
-     {
-      "jugador": "Colton McKivitz",
-      "pos": "OL",
-      "estatus": "Out",
-      "titular": true
-     }
-    ],
-    "SEA": [
-     {
-      "jugador": "Quenton Nelson",
-      "pos": "OL",
-      "estatus": "Doubtful",
-      "titular": true
-     },
-     {
-      "jugador": "Sam Darnold",
-      "pos": "QB",
-      "estatus": "Questionable",
-      "titular": true
-     }
-    ]
-   }
-  },
-  {
-   "id": "2026-S12-LV-CLE",
-   "fecha_utc": "2026-11-30T01:20Z",
-   "visitante": "LV",
-   "local": "CLE",
-   "estadio": "Huntington Bank Field",
-   "ciudad": "Cleveland, OH",
-   "neutral": false,
-   "spread_local": -4.5,
-   "spread_local_apertura": -5,
-   "over_under": 41.5,
-   "ml_local": -235,
-   "ml_visitante": 190,
-   "ml_local_apertura": -225,
-   "ml_visitante_apertura": 190,
-   "lesiones": {}
-  },
-  {
-   "id": "2026-S12-CAR-TB",
-   "fecha_utc": "2026-12-01T01:15Z",
-   "visitante": "CAR",
-   "local": "TB",
-   "estadio": "Raymond James Stadium",
-   "ciudad": "Tampa, FL",
-   "neutral": false,
-   "spread_local": -2.5,
-   "spread_local_apertura": -2.5,
-   "over_under": 43.5,
-   "ml_local": -157,
-   "ml_visitante": 132,
-   "ml_local_apertura": null,
-   "ml_visitante_apertura": null,
-   "lesiones": {}
   }
  ],
  "fuentes": [
-  "Momios y spreads actuales: bet365 vía Fox Sports (al 23-nov-2026); O/U de Chiefs-Bills: VegasInsider y Covers",
-  "Apertura: VegasInsider (Borgata / BetMGM); apertura de Panthers-Buccaneers no disponible",
-  "Lesiones: https://www.cbssports.com/nfl/injuries/ (estatus para la Semana 12, consultado 24-nov-2026)",
-  "Récords y días de descanso: no se publicaron esta semana porque las fuentes consultadas no coincidían"
+  "Calendario: Pro-Football-Reference, semana 15 de 2026 (16 partidos, sin equipos en descanso)",
+  "Momios actuales: BetUS (14-15 dic) para SF-LAC, SEA-PHI, CHI-BUF, CIN-CAR, MIA-GB, NYJ-ARI, DEN-LV, DET-MIN y NE-KC; DraftKings vía ESPN (14 dic) para JAX-HOU, CLE-NYG, IND-TEN, BAL-PIT, NO-TB y ATL-WSH",
+  "DAL-LAR: sin moneyline de casa de apuestas; se usó el promedio de mercados de predicción de DeFi Rate (15 dic)",
+  "Apertura: Covers (spreads de SF-LAC, SEA-PHI, CHI-BUF, DET-MIN) y DraftKings vía SportsBettingDime (13 dic) para los partidos del domingo 1 pm; moneylines de apertura no disponibles para 10 partidos",
+  "Lesiones: CBS Sports (https://www.cbssports.com/nfl/injuries/, 14-dic) y NFL.com reporte de semana 14; los reportes oficiales de la semana 15 salen a partir del 16-dic",
+  "Récords y último partido: standings de ESPN, Pro-Football-Reference y CBS Sports (al 15-dic)"
  ]
 }
