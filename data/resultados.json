@@ -1,85 +1,85 @@
 {
- "semana": 12,
+ "semana": 15,
  "resultados": [
   {
-   "id": "2026-S12-GB-LAR",
-   "puntos_local": 26,
-   "puntos_visitante": 13
+   "id": "2026-S15-SF-LAC",
+   "puntos_local": 21,
+   "puntos_visitante": 31
   },
   {
-   "id": "2026-S12-CHI-DET",
-   "puntos_local": 35,
-   "puntos_visitante": 39
+   "id": "2026-S15-SEA-PHI",
+   "puntos_local": 17,
+   "puntos_visitante": 25
   },
   {
-   "id": "2026-S12-PHI-DAL",
-   "puntos_local": 38,
-   "puntos_visitante": 39
+   "id": "2026-S15-CHI-BUF",
+   "puntos_local": 34,
+   "puntos_visitante": 28
   },
   {
-   "id": "2026-S12-KC-BUF",
-   "puntos_local": 13,
-   "puntos_visitante": 10
-  },
-  {
-   "id": "2026-S12-DEN-PIT",
-   "puntos_local": 27,
-   "puntos_visitante": 5
-  },
-  {
-   "id": "2026-S12-NO-CIN",
-   "puntos_local": 19,
-   "puntos_visitante": 9
-  },
-  {
-   "id": "2026-S12-NYG-IND",
-   "puntos_local": 30,
-   "puntos_visitante": 34
-  },
-  {
-   "id": "2026-S12-BAL-HOU",
-   "puntos_local": 26,
-   "puntos_visitante": 23
-  },
-  {
-   "id": "2026-S12-TEN-JAX",
-   "puntos_local": 37,
+   "id": "2026-S15-CIN-CAR",
+   "puntos_local": 45,
    "puntos_visitante": 20
   },
   {
-   "id": "2026-S12-NYJ-MIA",
-   "puntos_local": 12,
-   "puntos_visitante": 23
-  },
-  {
-   "id": "2026-S12-ATL-MIN",
+   "id": "2026-S15-MIA-GB",
    "puntos_local": 28,
-   "puntos_visitante": 14
+   "puntos_visitante": 7
   },
   {
-   "id": "2026-S12-NE-LAC",
+   "id": "2026-S15-JAX-HOU",
    "puntos_local": 10,
-   "puntos_visitante": 35
-  },
-  {
-   "id": "2026-S12-WSH-ARI",
-   "puntos_local": 17,
-   "puntos_visitante": 27
-  },
-  {
-   "id": "2026-S12-SEA-SF",
-   "puntos_local": 20,
-   "puntos_visitante": 17
-  },
-  {
-   "id": "2026-S12-LV-CLE",
-   "puntos_local": 13,
    "puntos_visitante": 16
   },
   {
-   "id": "2026-S12-CAR-TB",
+   "id": "2026-S15-CLE-NYG",
+   "puntos_local": 21,
+   "puntos_visitante": 13
+  },
+  {
+   "id": "2026-S15-IND-TEN",
    "puntos_local": 20,
-   "puntos_visitante": 38
+   "puntos_visitante": 14
+  },
+  {
+   "id": "2026-S15-BAL-PIT",
+   "puntos_local": 13,
+   "puntos_visitante": 13
+  },
+  {
+   "id": "2026-S15-NO-TB",
+   "puntos_local": 20,
+   "puntos_visitante": 32
+  },
+  {
+   "id": "2026-S15-ATL-WSH",
+   "puntos_local": 21,
+   "puntos_visitante": 22
+  },
+  {
+   "id": "2026-S15-NYJ-ARI",
+   "puntos_local": 14,
+   "puntos_visitante": 35
+  },
+  {
+   "id": "2026-S15-DEN-LV",
+   "puntos_local": 30,
+   "puntos_visitante": 31
+  },
+  {
+   "id": "2026-S15-DAL-LAR",
+   "puntos_local": 30,
+   "puntos_visitante": 23
+  },
+  {
+   "id": "2026-S15-DET-MIN",
+   "puntos_local": 24,
+   "puntos_visitante": 27
+  },
+  {
+   "id": "2026-S15-NE-KC",
+   "puntos_local": 20,
+   "puntos_visitante": 23
   }
  ]
 }

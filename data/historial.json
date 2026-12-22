@@ -1,7 +1,7 @@
 {
   "desde": "Semana 12, 2026",
-  "aciertos": 11,
-  "jugados": 16,
+  "aciertos": 21,
+  "jugados": 31,
   "semanas": [
     {
       "temporada": 2026,
@@ -103,6 +103,104 @@
           "partido": "CAR @ TB",
           "pronostico": "TB",
           "ganador": "CAR",
+          "acierto": false
+        }
+      ]
+    },
+    {
+      "temporada": 2026,
+      "semana": 15,
+      "aciertos": 10,
+      "jugados": 15,
+      "detalle": [
+        {
+          "partido": "SF @ LAC",
+          "pronostico": "SF",
+          "ganador": "SF",
+          "acierto": true
+        },
+        {
+          "partido": "SEA @ PHI",
+          "pronostico": "SEA",
+          "ganador": "SEA",
+          "acierto": true
+        },
+        {
+          "partido": "CHI @ BUF",
+          "pronostico": "BUF",
+          "ganador": "BUF",
+          "acierto": true
+        },
+        {
+          "partido": "CIN @ CAR",
+          "pronostico": "CIN",
+          "ganador": "CAR",
+          "acierto": false
+        },
+        {
+          "partido": "MIA @ GB",
+          "pronostico": "GB",
+          "ganador": "GB",
+          "acierto": true
+        },
+        {
+          "partido": "JAX @ HOU",
+          "pronostico": "JAX",
+          "ganador": "JAX",
+          "acierto": true
+        },
+        {
+          "partido": "CLE @ NYG",
+          "pronostico": "NYG",
+          "ganador": "NYG",
+          "acierto": true
+        },
+        {
+          "partido": "IND @ TEN",
+          "pronostico": "TEN",
+          "ganador": "TEN",
+          "acierto": true
+        },
+        {
+          "partido": "NO @ TB",
+          "pronostico": "TB",
+          "ganador": "NO",
+          "acierto": false
+        },
+        {
+          "partido": "ATL @ WSH",
+          "pronostico": "WSH",
+          "ganador": "ATL",
+          "acierto": false
+        },
+        {
+          "partido": "NYJ @ ARI",
+          "pronostico": "NYJ",
+          "ganador": "NYJ",
+          "acierto": true
+        },
+        {
+          "partido": "DEN @ LV",
+          "pronostico": "DEN",
+          "ganador": "DEN",
+          "acierto": true
+        },
+        {
+          "partido": "DAL @ LAR",
+          "pronostico": "LAR",
+          "ganador": "LAR",
+          "acierto": true
+        },
+        {
+          "partido": "DET @ MIN",
+          "pronostico": "MIN",
+          "ganador": "DET",
+          "acierto": false
+        },
+        {
+          "partido": "NE @ KC",
+          "pronostico": "KC",
+          "ganador": "NE",
           "acierto": false
         }
       ]

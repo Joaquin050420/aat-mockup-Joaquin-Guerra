@@ -1,209 +1,166 @@
 {
   "temporada": 2026,
-  "semana": 15,
-  "actualizado": "2026-12-15",
+  "semana": 16,
+  "actualizado": "2026-12-22",
   "descansan": [],
   "partidos": [
     {
-      "id": "2026-S15-SF-LAC",
-      "fecha_utc": "2026-12-18T01:15Z",
-      "local": "LAC",
-      "visitante": "SF",
-      "estadio": "SoFi Stadium",
-      "ciudad": "Inglewood, CA",
-      "neutral": false,
-      "record_local": "2-11",
-      "record_visitante": "12-1",
-      "spread_local": 11,
-      "spread_local_apertura": 12.5,
-      "over_under": 49.5,
-      "prob_mercado_local": 15.6,
-      "prob_apertura_local": 15.6,
-      "prob_modelo_local": 15.7,
-      "ajuste_local": 0.0,
-      "favorito": "SF",
-      "valor": null,
-      "factores": []
-    },
-    {
-      "id": "2026-S15-SEA-PHI",
-      "fecha_utc": "2026-12-19T22:00Z",
+      "id": "2026-S16-HOU-PHI",
+      "fecha_utc": "2026-12-25T01:15Z",
       "local": "PHI",
-      "visitante": "SEA",
+      "visitante": "HOU",
       "estadio": "Lincoln Financial Field",
       "ciudad": "Philadelphia, PA",
       "neutral": false,
-      "record_local": "4-9",
-      "record_visitante": "8-5",
-      "spread_local": 11.5,
-      "spread_local_apertura": 8.5,
-      "over_under": 39.5,
-      "prob_mercado_local": 16.7,
-      "prob_apertura_local": 16.7,
-      "prob_modelo_local": 15.9,
-      "ajuste_local": -0.8,
-      "favorito": "SEA",
-      "valor": null,
+      "record_local": "4-10",
+      "record_visitante": "5-9",
+      "spread_local": 7,
+      "spread_local_apertura": 8,
+      "over_under": 36.5,
+      "prob_mercado_local": 24.8,
+      "prob_apertura_local": 24.1,
+      "prob_modelo_local": 21.4,
+      "ajuste_local": -3.3,
+      "favorito": "HOU",
+      "valor": "HOU",
       "factores": [
+        {
+          "texto": "Joe Milton III (QB, PHI) en duda seria",
+          "puntos": -2.2
+        },
         {
           "texto": "Lane Johnson (linier ofensivo, PHI) fuera",
           "puntos": -0.6
-        },
-        {
-          "texto": "Dallas Goedert (ala cerrada, PHI) en duda seria",
-          "puntos": -0.5
         }
       ]
     },
     {
-      "id": "2026-S15-CHI-BUF",
-      "fecha_utc": "2026-12-20T01:20Z",
-      "local": "BUF",
-      "visitante": "CHI",
-      "estadio": "Highmark Stadium",
-      "ciudad": "Orchard Park, NY",
+      "id": "2026-S16-GB-CHI",
+      "fecha_utc": "2026-12-25T18:00Z",
+      "local": "CHI",
+      "visitante": "GB",
+      "estadio": "Soldier Field",
+      "ciudad": "Chicago, IL",
       "neutral": false,
-      "record_local": "11-2",
-      "record_visitante": "11-2",
-      "spread_local": -2,
-      "spread_local_apertura": -2.5,
-      "over_under": 56.5,
-      "prob_mercado_local": 57.1,
-      "prob_apertura_local": 57.1,
-      "prob_modelo_local": 57.7,
-      "ajuste_local": 0.6,
-      "favorito": "BUF",
+      "record_local": "11-3",
+      "record_visitante": "8-6",
+      "spread_local": -3.5,
+      "spread_local_apertura": -4,
+      "over_under": 49.5,
+      "prob_mercado_local": 63.2,
+      "prob_apertura_local": 65.6,
+      "prob_modelo_local": 62.4,
+      "ajuste_local": -0.9,
+      "favorito": "CHI",
       "valor": null,
       "factores": [
         {
-          "texto": "Colston Loveland (ala cerrada, CHI) fuera",
-          "puntos": 0.6
-        }
-      ]
-    },
-    {
-      "id": "2026-S15-CIN-CAR",
-      "fecha_utc": "2026-12-20T18:00Z",
-      "local": "CAR",
-      "visitante": "CIN",
-      "estadio": "Bank of America Stadium",
-      "ciudad": "Charlotte, NC",
-      "neutral": false,
-      "record_local": "7-6",
-      "record_visitante": "9-4",
-      "spread_local": 3.5,
-      "spread_local_apertura": null,
-      "over_under": 55.5,
-      "prob_mercado_local": 36.2,
-      "prob_apertura_local": 36.2,
-      "prob_modelo_local": 36.0,
-      "ajuste_local": -0.1,
-      "favorito": "CIN",
-      "valor": null,
-      "factores": []
-    },
-    {
-      "id": "2026-S15-MIA-GB",
-      "fecha_utc": "2026-12-20T18:00Z",
-      "local": "GB",
-      "visitante": "MIA",
-      "estadio": "Lambeau Field",
-      "ciudad": "Green Bay, WI",
-      "neutral": false,
-      "record_local": "7-6",
-      "record_visitante": "1-12",
-      "spread_local": -13.5,
-      "spread_local_apertura": null,
-      "over_under": 42.5,
-      "prob_mercado_local": 86.9,
-      "prob_apertura_local": 86.9,
-      "prob_modelo_local": 86.4,
-      "ajuste_local": -0.4,
-      "favorito": "GB",
-      "valor": null,
-      "factores": [
-        {
-          "texto": "Tucker Kraft (ala cerrada, GB) en duda seria",
-          "puntos": -0.5
-        }
-      ]
-    },
-    {
-      "id": "2026-S15-JAX-HOU",
-      "fecha_utc": "2026-12-20T18:00Z",
-      "local": "HOU",
-      "visitante": "JAX",
-      "estadio": "NRG Stadium",
-      "ciudad": "Houston, TX",
-      "neutral": false,
-      "record_local": "5-8",
-      "record_visitante": "9-4",
-      "spread_local": 3,
-      "spread_local_apertura": 1.5,
-      "over_under": 47.5,
-      "prob_mercado_local": 42.1,
-      "prob_apertura_local": 47.1,
-      "prob_modelo_local": 41.1,
-      "ajuste_local": -1.1,
-      "favorito": "JAX",
-      "valor": null,
-      "factores": [
-        {
-          "texto": "Aireontae Ersery (linier ofensivo, HOU) en duda seria",
+          "texto": "Colston Loveland (ala cerrada, CHI) en duda seria",
           "puntos": -0.5
         },
         {
-          "texto": "Trent Brown (linier ofensivo, HOU) en duda seria",
+          "texto": "Kyler Gordon (esquinero, CHI) en duda seria",
           "puntos": -0.5
         },
         {
-          "texto": "La línea se movió hacia JAX desde que abrió",
+          "texto": "Cam Lewis (esquinero, CHI) en duda seria",
+          "puntos": -0.5
+        },
+        {
+          "texto": "Brandon Cisse (esquinero, GB) en duda seria",
+          "puntos": 0.5
+        },
+        {
+          "texto": "La línea se movió hacia GB desde que abrió",
           "puntos": 0,
           "informativo": true
         }
       ]
     },
     {
-      "id": "2026-S15-CLE-NYG",
-      "fecha_utc": "2026-12-20T18:00Z",
-      "local": "NYG",
-      "visitante": "CLE",
-      "estadio": "MetLife Stadium",
-      "ciudad": "East Rutherford, NJ",
+      "id": "2026-S16-BUF-DEN",
+      "fecha_utc": "2026-12-25T21:30Z",
+      "local": "DEN",
+      "visitante": "BUF",
+      "estadio": "Empower Field at Mile High",
+      "ciudad": "Denver, CO",
       "neutral": false,
-      "record_local": "7-5-1",
-      "record_visitante": "8-5",
-      "spread_local": -2.5,
-      "spread_local_apertura": -3,
-      "over_under": 39.5,
-      "prob_mercado_local": 57.3,
-      "prob_apertura_local": 56.9,
-      "prob_modelo_local": 57.4,
-      "ajuste_local": 0.0,
-      "favorito": "NYG",
+      "record_local": "11-3",
+      "record_visitante": "12-2",
+      "spread_local": 3,
+      "spread_local_apertura": 3.5,
+      "over_under": 52.5,
+      "prob_mercado_local": 39.0,
+      "prob_apertura_local": 37.4,
+      "prob_modelo_local": 38.9,
+      "ajuste_local": -0.1,
+      "favorito": "BUF",
       "valor": null,
       "factores": []
     },
     {
-      "id": "2026-S15-IND-TEN",
-      "fecha_utc": "2026-12-20T18:00Z",
-      "local": "TEN",
-      "visitante": "IND",
-      "estadio": "Nissan Stadium",
-      "ciudad": "Nashville, TN",
+      "id": "2026-S16-LAR-SEA",
+      "fecha_utc": "2026-12-26T01:15Z",
+      "local": "SEA",
+      "visitante": "LAR",
+      "estadio": "Lumen Field",
+      "ciudad": "Seattle, WA",
       "neutral": false,
-      "record_local": "2-11",
-      "record_visitante": "4-9",
-      "spread_local": -1.5,
-      "spread_local_apertura": -1.5,
-      "over_under": 47.5,
-      "prob_mercado_local": 50.4,
-      "prob_apertura_local": 53.4,
-      "prob_modelo_local": 50.3,
-      "ajuste_local": -0.1,
-      "favorito": "TEN",
+      "record_local": "9-5",
+      "record_visitante": "8-6",
+      "spread_local": -3.5,
+      "spread_local_apertura": -5,
+      "over_under": 40.5,
+      "prob_mercado_local": 64.6,
+      "prob_apertura_local": 67.8,
+      "prob_modelo_local": 64.2,
+      "ajuste_local": -0.4,
+      "favorito": "SEA",
       "valor": null,
       "factores": [
+        {
+          "texto": "Ty Okada (safety, SEA) fuera",
+          "puntos": -0.4
+        },
+        {
+          "texto": "Omar Speights (apoyador, LAR) en duda seria",
+          "puntos": 0.3
+        },
+        {
+          "texto": "La línea se movió hacia LAR desde que abrió",
+          "puntos": 0,
+          "informativo": true
+        }
+      ]
+    },
+    {
+      "id": "2026-S16-CIN-IND",
+      "fecha_utc": "2026-12-26T21:30Z",
+      "local": "IND",
+      "visitante": "CIN",
+      "estadio": "Lucas Oil Stadium",
+      "ciudad": "Indianapolis, IN",
+      "neutral": false,
+      "record_local": "4-10",
+      "record_visitante": "9-5",
+      "spread_local": 7,
+      "spread_local_apertura": 7.5,
+      "over_under": 53.5,
+      "prob_mercado_local": 26.6,
+      "prob_apertura_local": 24.1,
+      "prob_modelo_local": 26.1,
+      "ajuste_local": -0.6,
+      "favorito": "CIN",
+      "valor": null,
+      "factores": [
+        {
+          "texto": "Grover Stewart (linier defensivo, IND) en duda seria",
+          "puntos": -0.3
+        },
+        {
+          "texto": "CJ Allen (apoyador, IND) en duda seria",
+          "puntos": -0.3
+        },
         {
           "texto": "La línea se movió hacia IND desde que abrió",
           "puntos": 0,
@@ -212,235 +169,320 @@
       ]
     },
     {
-      "id": "2026-S15-BAL-PIT",
-      "fecha_utc": "2026-12-20T18:00Z",
-      "local": "PIT",
-      "visitante": "BAL",
-      "estadio": "Acrisure Stadium",
-      "ciudad": "Pittsburgh, PA",
+      "id": "2026-S16-WSH-MIN",
+      "fecha_utc": "2026-12-27T01:00Z",
+      "local": "MIN",
+      "visitante": "WSH",
+      "estadio": "U.S. Bank Stadium",
+      "ciudad": "Minneapolis, MN",
       "neutral": false,
-      "record_local": "8-5",
-      "record_visitante": "4-9",
-      "spread_local": -3,
-      "spread_local_apertura": -3,
-      "over_under": 39.5,
-      "prob_mercado_local": 58.6,
-      "prob_apertura_local": 57.9,
-      "prob_modelo_local": 59.0,
-      "ajuste_local": 0.4,
-      "favorito": "PIT",
-      "valor": null,
-      "factores": []
-    },
-    {
-      "id": "2026-S15-NO-TB",
-      "fecha_utc": "2026-12-20T18:00Z",
-      "local": "TB",
-      "visitante": "NO",
-      "estadio": "Raymond James Stadium",
-      "ciudad": "Tampa, FL",
-      "neutral": false,
-      "record_local": "5-8",
-      "record_visitante": "3-10",
-      "spread_local": -6.5,
+      "record_local": "10-4",
+      "record_visitante": "6-7-1",
+      "spread_local": -7,
       "spread_local_apertura": -6.5,
-      "over_under": 44.5,
+      "over_under": 41.5,
       "prob_mercado_local": 72.5,
-      "prob_apertura_local": 72.9,
-      "prob_modelo_local": 75.3,
-      "ajuste_local": 2.8,
-      "favorito": "TB",
+      "prob_apertura_local": 73.0,
+      "prob_modelo_local": 73.0,
+      "ajuste_local": 0.5,
+      "favorito": "MIN",
       "valor": null,
       "factores": [
         {
-          "texto": "Tyler Shough (QB, NO) fuera",
-          "puntos": 3.0
+          "texto": "Kyle Van Noy (pass rusher, MIN) en duda seria",
+          "puntos": -0.5
+        },
+        {
+          "texto": "Treylon Burks (receptor, WSH) en duda seria",
+          "puntos": 0.5
+        },
+        {
+          "texto": "Drew Stevens (pateador, WSH) fuera",
+          "puntos": 0.5
         }
       ]
     },
     {
-      "id": "2026-S15-ATL-WSH",
-      "fecha_utc": "2026-12-20T18:00Z",
-      "local": "WSH",
-      "visitante": "ATL",
-      "estadio": "Northwest Stadium",
-      "ciudad": "Landover, MD",
+      "id": "2026-S16-CAR-PIT",
+      "fecha_utc": "2026-12-27T18:00Z",
+      "local": "PIT",
+      "visitante": "CAR",
+      "estadio": "Acrisure Stadium",
+      "ciudad": "Pittsburgh, PA",
       "neutral": false,
-      "record_local": "6-6-1",
-      "record_visitante": "3-10",
-      "spread_local": -6,
-      "spread_local_apertura": -5.5,
-      "over_under": 40.5,
-      "prob_mercado_local": 69.9,
-      "prob_apertura_local": 66.7,
-      "prob_modelo_local": 69.7,
-      "ajuste_local": -0.1,
-      "favorito": "WSH",
+      "record_local": "8-5-1",
+      "record_visitante": "8-6",
+      "spread_local": 3,
+      "spread_local_apertura": 1,
+      "over_under": 42.5,
+      "prob_mercado_local": 41.2,
+      "prob_apertura_local": 47.8,
+      "prob_modelo_local": 38.5,
+      "ajuste_local": -2.8,
+      "favorito": "CAR",
       "valor": null,
       "factores": [
         {
-          "texto": "La línea se movió hacia WSH desde que abrió",
+          "texto": "Mason Rudolph (QB, PIT) fuera",
+          "puntos": -3.0
+        },
+        {
+          "texto": "Devin Lloyd (apoyador, CAR) en duda seria",
+          "puntos": 0.3
+        },
+        {
+          "texto": "La línea se movió hacia CAR desde que abrió",
           "puntos": 0,
           "informativo": true
         }
       ]
     },
     {
-      "id": "2026-S15-NYJ-ARI",
-      "fecha_utc": "2026-12-20T21:05Z",
-      "local": "ARI",
-      "visitante": "NYJ",
-      "estadio": "State Farm Stadium",
-      "ciudad": "Glendale, AZ",
+      "id": "2026-S16-TB-ATL",
+      "fecha_utc": "2026-12-27T18:00Z",
+      "local": "ATL",
+      "visitante": "TB",
+      "estadio": "Mercedes-Benz Stadium",
+      "ciudad": "Atlanta, GA",
       "neutral": false,
-      "record_local": "4-9",
-      "record_visitante": "4-9",
-      "spread_local": 3.5,
-      "spread_local_apertura": null,
-      "over_under": 44.5,
-      "prob_mercado_local": 37.9,
-      "prob_apertura_local": 37.9,
-      "prob_modelo_local": 41.1,
-      "ajuste_local": 3.2,
-      "favorito": "NYJ",
-      "valor": "ARI",
-      "factores": [
-        {
-          "texto": "ARI llega con 7 días más de descanso",
-          "puntos": 3.0
-        }
-      ]
-    },
-    {
-      "id": "2026-S15-DEN-LV",
-      "fecha_utc": "2026-12-20T21:25Z",
-      "local": "LV",
-      "visitante": "DEN",
-      "estadio": "Allegiant Stadium",
-      "ciudad": "Las Vegas, NV",
-      "neutral": false,
-      "record_local": "5-8",
-      "record_visitante": "10-3",
-      "spread_local": 6,
-      "spread_local_apertura": null,
-      "over_under": 44.5,
-      "prob_mercado_local": 29.9,
-      "prob_apertura_local": 29.9,
-      "prob_modelo_local": 29.7,
-      "ajuste_local": -0.1,
-      "favorito": "DEN",
+      "record_local": "4-10",
+      "record_visitante": "5-9",
+      "spread_local": 3,
+      "spread_local_apertura": 3,
+      "over_under": 42.5,
+      "prob_mercado_local": 41.5,
+      "prob_apertura_local": 42.6,
+      "prob_modelo_local": 41.6,
+      "ajuste_local": 0.1,
+      "favorito": "TB",
       "valor": null,
       "factores": []
     },
     {
-      "id": "2026-S15-DAL-LAR",
-      "fecha_utc": "2026-12-20T21:25Z",
-      "local": "LAR",
-      "visitante": "DAL",
-      "estadio": "SoFi Stadium",
-      "ciudad": "Inglewood, CA",
+      "id": "2026-S16-LAC-MIA",
+      "fecha_utc": "2026-12-27T18:00Z",
+      "local": "MIA",
+      "visitante": "LAC",
+      "estadio": "Hard Rock Stadium",
+      "ciudad": "Miami Gardens, FL",
       "neutral": false,
-      "record_local": "7-6",
-      "record_visitante": "5-8",
-      "spread_local": -3.5,
-      "spread_local_apertura": null,
-      "over_under": 51.5,
-      "prob_mercado_local": 65.2,
-      "prob_apertura_local": 65.2,
-      "prob_modelo_local": 61.3,
-      "ajuste_local": -3.9,
-      "favorito": "LAR",
-      "valor": "DAL",
-      "factores": [
-        {
-          "texto": "DAL llega con 6 días más de descanso",
-          "puntos": -3.0
-        },
-        {
-          "texto": "Josh Wallace (esquinero, LAR) en duda seria",
-          "puntos": -0.5
-        },
-        {
-          "texto": "Omar Speights (apoyador, LAR) fuera",
-          "puntos": -0.4
-        }
-      ]
-    },
-    {
-      "id": "2026-S15-DET-MIN",
-      "fecha_utc": "2026-12-21T01:20Z",
-      "local": "MIN",
-      "visitante": "DET",
-      "estadio": "U.S. Bank Stadium",
-      "ciudad": "Minneapolis, MN",
-      "neutral": false,
-      "record_local": "10-3",
-      "record_visitante": "10-3",
-      "spread_local": -3.5,
-      "spread_local_apertura": -2.5,
-      "over_under": 46,
-      "prob_mercado_local": 63.8,
-      "prob_apertura_local": 63.8,
-      "prob_modelo_local": 65.0,
-      "ajuste_local": 1.1,
-      "favorito": "MIN",
+      "record_local": "1-13",
+      "record_visitante": "2-12",
+      "spread_local": 4.5,
+      "spread_local_apertura": 4,
+      "over_under": 41.5,
+      "prob_mercado_local": 33.6,
+      "prob_apertura_local": 34.9,
+      "prob_modelo_local": 31.9,
+      "ajuste_local": -1.7,
+      "favorito": "LAC",
       "valor": null,
       "factores": [
         {
-          "texto": "MIN llega con 3 días más de descanso",
-          "puntos": 1.7
-        },
-        {
-          "texto": "Andrew Van Ginkel (pass rusher, MIN) fuera",
-          "puntos": -0.6
-        },
-        {
-          "texto": "Isaiah Rodgers (esquinero, MIN) fuera",
-          "puntos": -0.6
-        },
-        {
-          "texto": "Penei Sewell (linier ofensivo, DET) fuera",
-          "puntos": 0.6
+          "texto": "LAC llega con 3 días más de descanso",
+          "puntos": -1.7
         }
       ]
     },
     {
-      "id": "2026-S15-NE-KC",
-      "fecha_utc": "2026-12-22T01:15Z",
-      "local": "KC",
-      "visitante": "NE",
-      "estadio": "GEHA Field at Arrowhead Stadium",
-      "ciudad": "Kansas City, MO",
+      "id": "2026-S16-ARI-NO",
+      "fecha_utc": "2026-12-27T18:00Z",
+      "local": "NO",
+      "visitante": "ARI",
+      "estadio": "Caesars Superdome",
+      "ciudad": "New Orleans, LA",
       "neutral": false,
-      "record_local": "9-4",
-      "record_visitante": "7-6",
-      "spread_local": -10.5,
-      "spread_local_apertura": null,
-      "over_under": 39,
-      "prob_mercado_local": 82.7,
-      "prob_apertura_local": 82.7,
-      "prob_modelo_local": 84.0,
-      "ajuste_local": 1.3,
-      "favorito": "KC",
+      "record_local": "4-10",
+      "record_visitante": "4-10",
+      "spread_local": -6,
+      "spread_local_apertura": -4,
+      "over_under": 44.5,
+      "prob_mercado_local": 71.0,
+      "prob_apertura_local": 65.8,
+      "prob_modelo_local": 67.9,
+      "ajuste_local": -3.1,
+      "favorito": "NO",
+      "valor": "ARI",
+      "factores": [
+        {
+          "texto": "Tyler Shough (QB, NO) fuera",
+          "puntos": -3.0
+        },
+        {
+          "texto": "La línea se movió hacia NO desde que abrió",
+          "puntos": 0,
+          "informativo": true
+        }
+      ]
+    },
+    {
+      "id": "2026-S16-NE-NYJ",
+      "fecha_utc": "2026-12-27T18:00Z",
+      "local": "NYJ",
+      "visitante": "NE",
+      "estadio": "MetLife Stadium",
+      "ciudad": "East Rutherford, NJ",
+      "neutral": false,
+      "record_local": "5-9",
+      "record_visitante": "8-6",
+      "spread_local": -3,
+      "spread_local_apertura": -3,
+      "over_under": 40.5,
+      "prob_mercado_local": 59.1,
+      "prob_apertura_local": 59.1,
+      "prob_modelo_local": 62.0,
+      "ajuste_local": 2.9,
+      "favorito": "NYJ",
       "valor": null,
       "factores": [
         {
           "texto": "Drake Maye (QB, NE) fuera",
           "puntos": 3.0
+        }
+      ]
+    },
+    {
+      "id": "2026-S16-CLE-BAL",
+      "fecha_utc": "2026-12-27T18:00Z",
+      "local": "BAL",
+      "visitante": "CLE",
+      "estadio": "M&T Bank Stadium",
+      "ciudad": "Baltimore, MD",
+      "neutral": false,
+      "record_local": "4-9-1",
+      "record_visitante": "8-6",
+      "spread_local": -3,
+      "spread_local_apertura": -1,
+      "over_under": 40.5,
+      "prob_mercado_local": 56.9,
+      "prob_apertura_local": 52.0,
+      "prob_modelo_local": 57.1,
+      "ajuste_local": 0.2,
+      "favorito": "BAL",
+      "valor": null,
+      "factores": [
+        {
+          "texto": "La línea se movió hacia BAL desde que abrió",
+          "puntos": 0,
+          "informativo": true
+        }
+      ]
+    },
+    {
+      "id": "2026-S16-TEN-LV",
+      "fecha_utc": "2026-12-27T21:05Z",
+      "local": "LV",
+      "visitante": "TEN",
+      "estadio": "Allegiant Stadium",
+      "ciudad": "Las Vegas, NV",
+      "neutral": false,
+      "record_local": "5-9",
+      "record_visitante": "3-11",
+      "spread_local": -3,
+      "spread_local_apertura": -2.5,
+      "over_under": 51.5,
+      "prob_mercado_local": 58.6,
+      "prob_apertura_local": 56.6,
+      "prob_modelo_local": 58.4,
+      "ajuste_local": -0.2,
+      "favorito": "LV",
+      "valor": null,
+      "factores": [
+        {
+          "texto": "La línea se movió hacia LV desde que abrió",
+          "puntos": 0,
+          "informativo": true
+        }
+      ]
+    },
+    {
+      "id": "2026-S16-SF-KC",
+      "fecha_utc": "2026-12-27T21:25Z",
+      "local": "KC",
+      "visitante": "SF",
+      "estadio": "GEHA Field at Arrowhead Stadium",
+      "ciudad": "Kansas City, MO",
+      "neutral": false,
+      "record_local": "9-5",
+      "record_visitante": "13-1",
+      "spread_local": 2.5,
+      "spread_local_apertura": 2.5,
+      "over_under": 47.5,
+      "prob_mercado_local": 42.9,
+      "prob_apertura_local": 42.9,
+      "prob_modelo_local": 40.4,
+      "ajuste_local": -2.5,
+      "favorito": "SF",
+      "valor": null,
+      "factores": [
+        {
+          "texto": "SF llega con 4 días más de descanso",
+          "puntos": -3.0
+        }
+      ]
+    },
+    {
+      "id": "2026-S16-JAX-DAL",
+      "fecha_utc": "2026-12-28T01:20Z",
+      "local": "DAL",
+      "visitante": "JAX",
+      "estadio": "AT&T Stadium",
+      "ciudad": "Arlington, TX",
+      "neutral": false,
+      "record_local": "5-9",
+      "record_visitante": "10-4",
+      "spread_local": 3.5,
+      "spread_local_apertura": 3.5,
+      "over_under": 53.5,
+      "prob_mercado_local": 35.7,
+      "prob_apertura_local": 36.1,
+      "prob_modelo_local": 36.9,
+      "ajuste_local": 1.2,
+      "favorito": "JAX",
+      "valor": null,
+      "factores": [
+        {
+          "texto": "Trevor Lawrence (QB, JAX) en duda",
+          "puntos": 0.8
         },
         {
-          "texto": "NE llega con 3 días más de descanso",
-          "puntos": -1.7
+          "texto": "Cole Van Lanen (linier ofensivo, JAX) fuera",
+          "puntos": 0.6
+        }
+      ]
+    },
+    {
+      "id": "2026-S16-NYG-DET",
+      "fecha_utc": "2026-12-29T01:15Z",
+      "local": "DET",
+      "visitante": "NYG",
+      "estadio": "Ford Field",
+      "ciudad": "Detroit, MI",
+      "neutral": false,
+      "record_local": "11-3",
+      "record_visitante": "8-5-1",
+      "spread_local": -6,
+      "spread_local_apertura": null,
+      "over_under": 48.5,
+      "prob_mercado_local": 70.6,
+      "prob_apertura_local": 70.6,
+      "prob_modelo_local": 70.4,
+      "ajuste_local": -0.1,
+      "favorito": "DET",
+      "valor": null,
+      "factores": [
+        {
+          "texto": "Blake Miller (linier ofensivo, DET) fuera",
+          "puntos": -0.6
         }
       ]
     }
   ],
   "fuentes": [
-    "Calendario: Pro-Football-Reference, semana 15 de 2026 (16 partidos, sin equipos en descanso)",
-    "Momios actuales: BetUS (14-15 dic) para SF-LAC, SEA-PHI, CHI-BUF, CIN-CAR, MIA-GB, NYJ-ARI, DEN-LV, DET-MIN y NE-KC; DraftKings vía ESPN (14 dic) para JAX-HOU, CLE-NYG, IND-TEN, BAL-PIT, NO-TB y ATL-WSH",
-    "DAL-LAR: sin moneyline de casa de apuestas; se usó el promedio de mercados de predicción de DeFi Rate (15 dic)",
-    "Apertura: Covers (spreads de SF-LAC, SEA-PHI, CHI-BUF, DET-MIN) y DraftKings vía SportsBettingDime (13 dic) para los partidos del domingo 1 pm; moneylines de apertura no disponibles para 10 partidos",
-    "Lesiones: CBS Sports (https://www.cbssports.com/nfl/injuries/, 14-dic) y NFL.com reporte de semana 14; los reportes oficiales de la semana 15 salen a partir del 16-dic",
-    "Récords y último partido: standings de ESPN, Pro-Football-Reference y CBS Sports (al 15-dic)"
+    "Calendario: Pro-Football-Reference y ESPN, semana 16 de 2026 (16 partidos, sin equipos en descanso); horarios convertidos de ET a UTC",
+    "Momios actuales y de apertura: VegasInsider (22-dic); aperturas de Borgata o BetMGM según el partido; NYG-DET sin línea de apertura disponible. Contraste con DraftKings vía ESPN (21-dic)",
+    "Lesiones: CBS Sports (página general y por equipo, entradas al 20-21 dic); titulares confirmados con depth charts de ESPN, Ourlads y CBS",
+    "Récords: standings de ESPN tras la semana 15 (incluye NE 23-20 en KC), coinciden con los resultados de la semana 15",
+    "Resultados semana 15: Pro-Football-Reference; NE-KC (23-20) por DAZN y The Sportscast"
   ]
 }
